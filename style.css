@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Paradise';
-  src: url('/assets/fonts/Ac437_ToshibaTxL2_8x8.ttf') format('truetype');
+  src: url('assets/fonts/Ac437_ToshibaTxL2_8x8.ttf') format('truetype');
 }
 
 /* Sin modo oscuro automático del navegador (invierte iconos y texto) */
