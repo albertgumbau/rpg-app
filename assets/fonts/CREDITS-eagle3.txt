@@ -1,0 +1,4 @@
+eagle3.png: atlas of the bitmap font "Eagle Computer Spirit PC CGA (70-5024B), alt. font #3" (8x8, CP437).
+Source: EAGLE3.F08 from https://github.com/viler-int10h/vga-text-mode-fonts
+(VileR, "The Ultimate Oldschool PC Font Pack", https://int10h.org/oldschool-pc-fonts/).
+That pack is published by its author under CC BY-SA 4.0; check its page for the exact terms before redistributing.

@@ -1,0 +1,2 @@
+Ac437_ToshibaTxL2_8x8.ttf: Toshiba TxL2 8x8 (aspect-corrected), de "The Ultimate Oldschool PC Font Pack" v2.2 por VileR (https://int10h.org/oldschool-pc-fonts/).
+Licencia: Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/).

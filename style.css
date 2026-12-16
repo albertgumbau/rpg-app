@@ -1,0 +1,70 @@
+@font-face {
+  font-family: 'Paradise';
+  src: url('/assets/fonts/Ac437_ToshibaTxL2_8x8.ttf') format('truetype');
+}
+
+/* Sin modo oscuro automático del navegador (invierte iconos y texto) */
+:root {
+  color-scheme: only light;
+}
+
+/* Fuente por defecto: Toshiba TxL2 8x8 (corregida de proporción), de píxeles. 8px es su tamaño real; para más grande, múltiplos de 8 (16px, 24px...) para que se vea nítida */
+body {
+  font: 8px Paradise, monospace;
+  -webkit-font-smoothing: none;
+  margin: 0;
+  padding: 0;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #000000;
+  user-select: none;   /* que al pulsar no se seleccione el texto (el azul del navegador) */
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+input, textarea {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+#app {
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  display: block;
+}
+
+/* Pantalla de carga: tres puntos que se encienden de uno en uno. Se ve desde el primer momento y main.ts la quita al dibujar el primer fotograma.
+   #trip es la misma pantalla al viajar a un waypoint (trip.ts) */
+#loading,
+#trip {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #000000;
+}
+#loading i,
+#trip i {
+  width: 12px;
+  height: 12px;
+  background: #ffffff;
+  animation: loading-dot 1.2s infinite;
+}
+#loading i:nth-child(2),
+#trip i:nth-child(2) { animation-delay: 0.2s; }
+#loading i:nth-child(3),
+#trip i:nth-child(3) { animation-delay: 0.4s; }
+@keyframes loading-dot {
+  0%, 60%, 100% { opacity: 0.2; }
+  30% { opacity: 1; }
+}
